@@ -1,4 +1,5 @@
 As an administrator, once you have been registered within the Hub [see the FLAME Docs](https://docs.privateaim.net/guide/admin/) you can register individual nodes for each of your node deployments:
+* Go to https://privateaim.dev and sign in
 * Navigate to "Admin" in the top bar
 * Select "General" on the left sidebar and choose "Nodes"
 * Click "+add" and fill out the necessary information, click the "+" sign for the default registry, then click the "create" button
